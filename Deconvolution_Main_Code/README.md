@@ -17,6 +17,8 @@ Deconvolution_Main_Code/
 ├── generate_simulatedbulk_countmatrix.R
 ├── ROSMAP24_pseudobulk_countmatrix_metadata.R
 └── ROSMAP24_actual_celltype_proportions.R
+└── spikein_dependentsim.R
+└── runDEGs_permutationTest.R
 ```
 
 ## Requirements
